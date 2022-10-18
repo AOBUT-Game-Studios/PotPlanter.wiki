@@ -44,7 +44,7 @@ How is being able to learn so quickly a weakness. Well when one has many idea's 
 
 Ok that's pretty bad, but I am in design school now, and I'm learning so much about how project creation works, and how documentation works, and now I must figure out how I can use these new tools effectively. This is why I want to redesign this system, because I see a way in which I can get the best of both worlds, which I didn't see before.
 
-Games are insanely expansive, comprised of thousands of idea's. Well guess what I have more than I need of, IDEA'S! I need to train myself to think of idea's in the terms of a project, and not in the terms of a broad game concept. I need to pick a concept, stick with it, and direct my brainpower towards generating a factory of idea's for this game. More important than that I need to learn how to write these idea's down so that I can properly understand them myself before jumping into the deep end of development. I want Planter to be that project, and hopefully it might be the first one I finish.
+Games are insanely expansive, comprised of thousands of idea's. Well guess what I have more than I need of, IDEA'S! I need to train myself to think of idea's in the terms of a project, and not in the terms of a broad game concept. I need to pick a concept, stick with it, and direct my brainpower towards generating a factory of idea's for this game. More important than that I need to learn how to write these idea's down so that I can properly understand them myself before jumping into the deep end of development. I want Pot Planter to be that project, and hopefully it might be the first one I finish.
 
 I'll discuss the new workflow process on it's respective page.
 
